@@ -568,19 +568,44 @@
           this.toggleFullscreen();
         });
 
+        this.wheelLockUntil = 0;
+
         this.viewport.addEventListener('click', (e) => {
           if (this.drawerOpen) {
             this.toggleDrawer(false);
             return;
           }
-          const rect = this.viewport.getBoundingClientRect();
-          const clickX = e.clientX - rect.left;
-          if (clickX > rect.width / 2) {
+          this.next();
+        });
+
+        this.viewport.addEventListener('contextmenu', (e) => {
+          e.preventDefault();
+          if (this.drawerOpen) {
+            this.toggleDrawer(false);
+            return;
+          }
+          this.prev();
+        });
+
+        window.addEventListener('wheel', (e) => {
+          if (this.drawerOpen) return;
+
+          const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+          if (Math.abs(delta) < 12) return;
+
+          e.preventDefault();
+
+          const now = performance.now();
+          if (now < this.wheelLockUntil || this.isAnimating) return;
+
+          this.wheelLockUntil = now + 850;
+
+          if (delta > 0) {
             this.next();
           } else {
             this.prev();
           }
-        });
+        }, { passive: false });
 
         window.addEventListener('keydown', (e) => {
           if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') {
