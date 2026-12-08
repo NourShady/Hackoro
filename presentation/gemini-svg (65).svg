@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%">
+  <defs>
+    
+    <radialGradient id="bg-grad-s01" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="60%" stop-color="#04060b" />
+      <stop offset="100%" stop-color="#000205" />
+    </radialGradient>
+
+    
+    <radialGradient id="halo-paris-s01" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#00f3ff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00f3ff" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="halo-giza-s01" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9800" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#ff9800" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ff9800" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="halo-london-s01" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e040fb" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#e040fb" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#e040fb" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="route-1-s01" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff" />
+      <stop offset="100%" stop-color="#ff9800" />
+    </linearGradient>
+
+    <linearGradient id="route-2-s01" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9800" />
+      <stop offset="100%" stop-color="#e040fb" />
+    </linearGradient>
+
+    <linearGradient id="route-long-s01" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff" />
+      <stop offset="50%" stop-color="#7d9ec0" />
+      <stop offset="100%" stop-color="#e040fb" />
+    </linearGradient>
+
+    
+    <filter id="glow-cyan-s01" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-purple-s01" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-amber-s01" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes routeDashS01 {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes ringSpinCwS01 {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes ringSpinCcwS01 {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes beaconBlinkS01 {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    .route-flow-s01 { stroke-dasharray: 8 8; animation: routeDashS01 6s linear infinite; }
+    .route-flow-slow-s01 { stroke-dasharray: 6 10; animation: routeDashS01 9s linear infinite; }
+    .orbit-cw-s01 { transform-origin: center; animation: ringSpinCwS01 22s linear infinite; }
+    .orbit-ccw-s01 { transform-origin: center; animation: ringSpinCcwS01 26s linear infinite; }
+    .beacon-s01 { animation: beaconBlinkS01 2.6s ease-in-out infinite; }
+  </style>
+
+  
+  <rect width="1000" height="650" fill="url(#bg-grad-s01)" />
+
+  <g opacity="0.04" stroke="#ffffff" stroke-width="1">
+    <path d="M 0,100 L 1000,100 M 0,200 L 1000,200 M 0,300 L 1000,300 M 0,400 L 1000,400 M 0,500 L 1000,500 M 0,600 L 1000,600" />
+    <path d="M 100,0 L 100,650 M 200,0 L 200,650 M 300,0 L 300,650 M 400,0 L 400,650 M 500,0 L 500,650 M 600,0 L 600,650 M 700,0 L 700,650 M 800,0 L 800,650 M 900,0 L 900,650" />
+  </g>
+
+  
+  <g transform="translate(500, 32)">
+    <rect x="-125" y="-13" width="250" height="24" rx="12" fill="#061224" stroke="#00f3ff" stroke-width="1" stroke-opacity="0.6" />
+    <text x="0" y="3" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="bold" letter-spacing="2" fill="#00f3ff">SLIDE 01   |   SPEAKER 01</text>
+  </g>
+
+  <text x="500" y="78" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="29" font-weight="900" letter-spacing="3.5" fill="#ffffff" filter="url(#glow-cyan-s01)">
+    ACROSS THE <tspan fill="#00f3ff">WORLD</tspan>
+  </text>
+
+  <text x="500" y="105" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="2" fill="#7d9ec0">
+    PARIS • GIZA • LONDON — THOUSANDS OF KILOMETERS APART
+  </text>
+
+  
+  <g fill="none">
+    
+    <path d="M 185,248 Q 500,118 815,248" stroke="url(#route-long-s01)" stroke-width="1.8" opacity="0.7" class="route-flow-slow-s01" />
+
+    
+    <path d="M 250,350 Q 345,272 430,350" stroke="url(#route-1-s01)" stroke-width="2" opacity="0.8" class="route-flow-s01" />
+
+    
+    <path d="M 570,350 Q 655,272 750,350" stroke="url(#route-2-s01)" stroke-width="2" opacity="0.8" class="route-flow-s01" />
+
+    
+    <g filter="url(#glow-cyan-s01)">
+      <path d="M 9,0 L 2,-2 L -4,-9 L -6,-9 L -2,-1.5 L -8,-1.2 L -11,-4.5 L -12.5,-4.5 L -10.5,0 L -12.5,4.5 L -11,4.5 L -8,1.2 L -2,1.5 L -6,9 L -4,9 L 2,2 Z" fill="#ffffff" stroke="#00f3ff" stroke-width="0.8" />
+      <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M 185,248 Q 500,118 815,248" />
+    </g>
+
+    
+    <g filter="url(#glow-amber-s01)">
+      <path d="M 8,0 L 1.5,-1.8 L -3.5,-8 L -5.5,-8 L -2,-1.3 L -7,-1 L -9.5,-4 L -11,-4 L -9,0 L -11,4 L -9.5,4 L -7,1 L -2,1.3 L -5.5,8 L -3.5,8 L 1.5,1.8 Z" fill="#ffe0b2" stroke="#ff9800" stroke-width="0.7" />
+      <animateMotion dur="6.5s" repeatCount="indefinite" rotate="auto" path="M 250,350 Q 345,272 430,350" />
+    </g>
+
+    
+    <g filter="url(#glow-purple-s01)">
+      <path d="M 8,0 L 1.5,-1.8 L -3.5,-8 L -5.5,-8 L -2,-1.3 L -7,-1 L -9.5,-4 L -11,-4 L -9,0 L -11,4 L -9.5,4 L -7,1 L -2,1.3 L -5.5,8 L -3.5,8 L 1.5,1.8 Z" fill="#f3d4fa" stroke="#e040fb" stroke-width="0.7" />
+      <animateMotion dur="7.5s" begin="2s" repeatCount="indefinite" rotate="auto" path="M 570,350 Q 655,272 750,350" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(500, 183)">
+    <rect x="-92" y="-14" width="184" height="26" rx="13" fill="#061224" stroke="#00f3ff" stroke-width="1.2" stroke-opacity="0.75" />
+    <text x="0" y="3" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" font-weight="900" letter-spacing="1.4" fill="#9deeff">3,500 KM  |  ~5 HRS</text>
+  </g>
+
+  
+  <g transform="translate(185, 385)">
+    <circle cx="0" cy="-20" r="145" fill="url(#halo-paris-s01)" />
+
+    <rect x="-132" y="-145" width="264" height="292" rx="16" fill="#05101f" stroke="#00f3ff" stroke-width="1.8" stroke-opacity="0.85" />
+
+    <rect x="-92" y="-128" width="184" height="22" rx="6" fill="#042236" stroke="#00f3ff" stroke-width="1" />
+    <text x="0" y="-113" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10" font-weight="bold" letter-spacing="1.5" fill="#00f3ff">01 • PARIS, FRANCE</text>
+
+    <g transform="translate(0, -10)">
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#00f3ff" stroke-width="1.2" stroke-dasharray="10 8" opacity="0.45" class="orbit-cw-s01" />
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#7d9ec0" stroke-width="1" stroke-dasharray="5 9" opacity="0.35" class="orbit-ccw-s01" />
+    </g>
+
+    <g transform="translate(0, 74)">
+      <line x1="-88" y1="0" x2="88" y2="0" stroke="#00f3ff" stroke-width="1.4" opacity="0.65" />
+
+      <path d="M -52,0 Q -26,-56 -10,-152 L -4,-152 L -4,-166 L 0,-182 L 4,-166 L 4,-152 L 10,-152 Q 26,-56 52,0 L 28,0 A 28,28 0 0,0 -28,0 Z" fill="#071b2e" stroke="#00f3ff" stroke-width="2" filter="url(#glow-cyan-s01)" />
+
+      <rect x="-38" y="-48" width="76" height="7" rx="2" fill="#0b2c47" stroke="#00f3ff" stroke-width="1.3" />
+      <rect x="-23" y="-96" width="46" height="6" rx="2" fill="#0b2c47" stroke="#00f3ff" stroke-width="1.3" />
+      <rect x="-10" y="-152" width="20" height="5" rx="1.5" fill="#0b2c47" stroke="#00f3ff" stroke-width="1.2" />
+
+      <g stroke="#7d9ec0" stroke-width="1.1" opacity="0.65">
+        <line x1="-29" y1="-48" x2="18" y2="-90" />
+        <line x1="29" y1="-48" x2="-18" y2="-90" />
+        <line x1="-17" y1="-96" x2="9" y2="-147" />
+        <line x1="17" y1="-96" x2="-9" y2="-147" />
+        <line x1="0" y1="-28" x2="0" y2="-152" stroke="#00f3ff" stroke-opacity="0.5" />
+      </g>
+
+      <circle cx="0" cy="-184" r="4" fill="#00f3ff" filter="url(#glow-cyan-s01)" class="beacon-s01" />
+      <circle cx="0" cy="-184" r="1.8" fill="#ffffff" />
+    </g>
+
+    <text x="0" y="106" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#ffffff">EIFFEL TOWER</text>
+    <text x="0" y="126" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" font-weight="bold" fill="#9deeff">48.8584° N, 2.2945° E</text>
+  </g>
+
+  
+  <g transform="translate(500, 385)">
+    <circle cx="0" cy="-20" r="145" fill="url(#halo-giza-s01)" />
+
+    <rect x="-132" y="-145" width="264" height="292" rx="16" fill="#140d05" stroke="#ff9800" stroke-width="1.8" stroke-opacity="0.88" />
+
+    <rect x="-92" y="-128" width="184" height="22" rx="6" fill="#2b1906" stroke="#ff9800" stroke-width="1" />
+    <text x="0" y="-113" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10" font-weight="bold" letter-spacing="1.5" fill="#ffb74d">02 • GIZA, EGYPT</text>
+
+    <g transform="translate(0, -14)">
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#ff9800" stroke-width="1.2" stroke-dasharray="10 8" opacity="0.45" class="orbit-ccw-s01" />
+      <circle cx="0" cy="0" r="58" fill="none" stroke="#ffe0b2" stroke-width="1" stroke-dasharray="5 9" opacity="0.32" class="orbit-cw-s01" />
+    </g>
+
+    <g transform="translate(0, 74)">
+      <line x1="-92" y1="0" x2="92" y2="0" stroke="#ff9800" stroke-width="1.4" opacity="0.7" />
+
+      <polygon points="-86,0 -34,-86 12,0" fill="#1f1307" stroke="#ffb74d" stroke-width="1.5" opacity="0.85" />
+      <line x1="-34" y1="-86" x2="-22" y2="0" stroke="#ff9800" stroke-width="1" opacity="0.55" />
+
+      <polygon points="24,0 56,-54 88,0" fill="#1f1307" stroke="#ffb74d" stroke-width="1.5" opacity="0.85" />
+      <line x1="56" y1="-54" x2="62" y2="0" stroke="#ff9800" stroke-width="1" opacity="0.55" />
+
+      <polygon points="-58,0 4,-122 66,0" fill="#241507" stroke="#ff9800" stroke-width="2.2" filter="url(#glow-amber-s01)" />
+      <polygon points="4,-122 22,0 66,0" fill="#3a210a" opacity="0.65" />
+      <line x1="4" y1="-122" x2="22" y2="0" stroke="#ffe0b2" stroke-width="1.4" opacity="0.85" />
+
+      <g stroke="#ffb74d" stroke-width="1" opacity="0.38">
+        <line x1="-22" y1="-70" x2="38" y2="-70" />
+        <line x1="-39" y1="-36" x2="51" y2="-36" />
+      </g>
+
+      <polygon points="4,-129 11,-115 -3,-115" fill="#ffe0b2" filter="url(#glow-amber-s01)" class="beacon-s01" />
+    </g>
+
+    <text x="0" y="106" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#ffffff">GIZA PYRAMIDS</text>
+    <text x="0" y="126" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" font-weight="bold" fill="#ffe0b2">29.9792° N, 31.1342° E</text>
+  </g>
+
+  
+  <g transform="translate(815, 385)">
+    <circle cx="0" cy="-20" r="145" fill="url(#halo-london-s01)" />
+
+    <rect x="-132" y="-145" width="264" height="292" rx="16" fill="#110619" stroke="#e040fb" stroke-width="1.8" stroke-opacity="0.85" />
+
+    <rect x="-92" y="-128" width="184" height="22" rx="6" fill="#250936" stroke="#e040fb" stroke-width="1" />
+    <text x="0" y="-113" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10" font-weight="bold" letter-spacing="1.5" fill="#e040fb">03 • LONDON, UK</text>
+
+    <g transform="translate(0, -10)">
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#e040fb" stroke-width="1.2" stroke-dasharray="10 8" opacity="0.45" class="orbit-cw-s01" />
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#f3a6ff" stroke-width="1" stroke-dasharray="5 9" opacity="0.35" class="orbit-ccw-s01" />
+    </g>
+
+    
+    <g transform="translate(0, 74)">
+      <line x1="-88" y1="0" x2="88" y2="0" stroke="#e040fb" stroke-width="1.4" opacity="0.65" />
+
+      
+      <rect x="-62" y="-26" width="124" height="26" rx="2" fill="#160722" stroke="#f3a6ff" stroke-width="1.2" opacity="0.85" />
+      <g stroke="#e040fb" stroke-width="1" opacity="0.55">
+        <line x1="-46" y1="-22" x2="-46" y2="-4" />
+        <line x1="-32" y1="-22" x2="-32" y2="-4" />
+        <line x1="32" y1="-22" x2="32" y2="-4" />
+        <line x1="46" y1="-22" x2="46" y2="-4" />
+      </g>
+
+      
+      <rect x="-20" y="-92" width="40" height="92" fill="#1d092b" stroke="#e040fb" stroke-width="1.9" filter="url(#glow-purple-s01)" />
+      
+      <g stroke="#f3a6ff" stroke-width="1" opacity="0.45">
+        <line x1="-10" y1="-90" x2="-10" y2="-4" />
+        <line x1="0" y1="-90" x2="0" y2="-4" />
+        <line x1="10" y1="-90" x2="10" y2="-4" />
+      </g>
+
+      
+      <rect x="-25" y="-134" width="50" height="42" rx="3" fill="#230b34" stroke="#e040fb" stroke-width="2" filter="url(#glow-purple-s01)" />
+      
+      <circle cx="0" cy="-113" r="15" fill="#12051c" stroke="#f3a6ff" stroke-width="1.8" />
+      <circle cx="0" cy="-113" r="11" fill="none" stroke="#e040fb" stroke-width="0.9" stroke-dasharray="2 3" />
+      
+      <line x1="0" y1="-113" x2="-6" y2="-118" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="0" y1="-113" x2="7" y2="-121" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="0" cy="-113" r="2" fill="#e040fb" />
+
+      
+      <rect x="-21" y="-148" width="42" height="14" fill="#1d092b" stroke="#f3a6ff" stroke-width="1.4" />
+      <line x1="-10" y1="-148" x2="-10" y2="-134" stroke="#e040fb" stroke-width="1.1" />
+      <line x1="0" y1="-148" x2="0" y2="-134" stroke="#e040fb" stroke-width="1.1" />
+      <line x1="10" y1="-148" x2="10" y2="-134" stroke="#e040fb" stroke-width="1.1" />
+
+      
+      <polygon points="-23,-148 0,-174 23,-148" fill="#2a0d3d" stroke="#e040fb" stroke-width="1.8" />
+      <line x1="0" y1="-174" x2="0" y2="-186" stroke="#f3a6ff" stroke-width="1.8" />
+
+      
+      <circle cx="0" cy="-187" r="3.8" fill="#e040fb" filter="url(#glow-purple-s01)" class="beacon-s01" />
+      <circle cx="0" cy="-187" r="1.6" fill="#ffffff" />
+    </g>
+
+    <text x="0" y="106" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#ffffff">BIG BEN</text>
+    <text x="0" y="126" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" font-weight="bold" fill="#f3a6ff">51.5007° N, 0.1246° W</text>
+  </g>
+
+  
+  <g transform="translate(500, 602)">
+    <rect x="-450" y="-18" width="900" height="34" rx="8" fill="#050a14" stroke="#1a2d48" stroke-width="1.5" />
+    <text x="0" y="3" text-anchor="middle" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="bold" letter-spacing="1.5" fill="#7d9ec0">
+      <tspan fill="#00f3ff">BREAKFAST IN PARIS</tspan>  |  <tspan fill="#ffb74d">SUNSET IN GIZA</tspan>  |  <tspan fill="#f3a6ff">NIGHT IN LONDON</tspan>
+    </text>
+  </g>
+</svg>
